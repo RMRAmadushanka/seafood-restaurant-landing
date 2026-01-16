@@ -1527,14 +1527,17 @@ h4 { font-size: var(--text-xl); }
     }
     
     .detail-item {
-      flex-direction: column;
-      text-align: center;
-      gap: var(--space-md);
-    }
+        flex-direction: column;
+        align-items: center;   /* 🔥 THIS is key */
+        text-align: center;
+        gap: var(--space-sm);
+      }
     
-    .detail-icon-large {
-      margin-top: 0;
-    }
+      .detail-item > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;   /* Center text block */
+      }
   }
   
   @media (max-width: 480px) {
