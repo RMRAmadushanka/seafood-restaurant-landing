@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kraken Seafood Kitchen - Premium seafood restaurant offering the freshest catches, signature seafood baskets, and oceanfront dining experience.">
+    <title>Kraken Seafood Kitchen | Premium Seafood Restaurant</title>
+    
+    <!-- Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Fonts: Cormorant Garamond for elegance, DM Sans for readability -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- ================================
+         NAVIGATION
+    ================================= -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="assets/images/logo.png" alt="Kraken Seafood Kitchen" class="logo-img">
+                <span class="logo-text">Kraken Seafood Kitchen</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="#reserve" class="btn btn-primary nav-cta">Reserve a Table</a>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ================================
+         HERO SECTION
+    ================================= -->
+    <header class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-wave"></div>
+        </div>
+        <div class="hero-content">
+            <span class="hero-tagline">Est. 2015 • Fresh from the Ocean</span>
+            <h1 class="hero-title">
+                Where the <em>Kraken</em><br>
+                Rules the Kitchen
+            </h1>
+            <p class="hero-description">
+                Experience the finest sustainably-sourced seafood, prepared with passion 
+                and served with an ocean view that takes your breath away.
+            </p>
+            <div class="hero-cta">
+                <a href="#reserve" class="btn btn-primary btn-large">Reserve a Table</a>
+                <a href="#menu" class="btn btn-outline btn-large">Explore Menu</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================================
+         MENU PREVIEW SECTION
+    ================================= -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <span class="section-label">Our Menu</span>
+                <h2 class="section-title">Signature Selections</h2>
+                <p class="section-subtitle">
+                    Curated dishes that showcase the ocean's finest offerings
+                </p>
+            </div>
+
+            <!-- Featured Cards -->
+            <div class="featured-dishes">
+                <!-- Seafood Basket Card -->
+                <article class="featured-card">
+                    <div class="featured-card-image">
+                        <img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=600&h=400&fit=crop" 
+                             alt="Seafood Basket with scallops, prawns, squid and fresh fish" 
+                             loading="lazy">
+                        <span class="featured-badge">Chef's Favorite</span>
+                    </div>
+                    <div class="featured-card-content">
+                        <div class="featured-card-header">
+                            <h3>Seafood Basket</h3>
+                            <span class="price">$37.90</span>
+                        </div>
+                        <p class="featured-description">
+                            A generous selection of scallops, prawns & squid with your choice of 
+                            premium fish — Barramundi, Gold Band Snapper, Red Emperor, or Gummy Shark.
+                        </p>
+                        <ul class="featured-details">
+                            <li><span class="detail-icon">🍳</span> Crumbed, Battered, or Grilled</li>
+                            <li><span class="detail-icon">🌶️</span> Grilled: Spicy Sambal or Greek Lemon Dressing</li>
+                            <li><span class="detail-icon">🥗</span> Chips, garden salad, lemon wedge & dipping sauce</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Seafood Platter Card -->
+                <article class="featured-card featured-card-premium">
+                    <div class="featured-card-image">
+                        <img src="https://images.unsplash.com/photo-1559742811-822873691df8?w=600&h=400&fit=crop" 
+                             alt="Seafood Platter with crab, prawns, scallops and mussels" 
+                             loading="lazy">
+                        <span class="featured-badge premium">Premium Selection</span>
+                    </div>
+                    <div class="featured-card-content">
+                        <div class="featured-card-header">
+                            <h3>Seafood Platter Grill</h3>
+                            <span class="price">$99.90</span>
+                        </div>
+                        <p class="featured-description">
+                            The ultimate seafood experience — crab, scallops, tiger prawns, squid & mussels 
+                            with your choice of premium fish, grilled to perfection.
+                        </p>
+                        <ul class="featured-details">
+                            <li><span class="detail-icon">🦀</span> Crab, Scallops, Tiger Prawns, Squid, Mussels</li>
+                            <li><span class="detail-icon">🐟</span> Barramundi, Red Emperor, Snapper, or Shark</li>
+                            <li><span class="detail-icon">🍟</span> Chips, aioli, tartare & garden salad</li>
+                        </ul>
+                        <span class="serves-badge">Serves 2-3</span>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Menu Categories (Tabs) -->
+            <div class="menu-categories">
+                <div class="category-tabs" role="tablist">
+                    <button class="tab-btn active" data-tab="mains" role="tab" aria-selected="true">Mains</button>
+                    <button class="tab-btn" data-tab="oysters" role="tab" aria-selected="false">Fresh Oysters</button>
+                    <button class="tab-btn" data-tab="sides" role="tab" aria-selected="false">Sides</button>
+                    <button class="tab-btn" data-tab="drinks" role="tab" aria-selected="false">Drinks</button>
+                </div>
+
+                <!-- Mains Tab -->
+                <div class="tab-content active" id="mains" role="tabpanel">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <span class="item-name">Gold Band Snapper</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$27.90</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Barramundi</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$27.90</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Red Emperor</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$27.90</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Gummy Shark</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$25.90</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Baby Squid</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$27.90</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Prawn Cutlets</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$32.90</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Chili Mussels (1kg)</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$31.90</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Deluxe Fish & Chips</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$32.90</span>
+                        </div>
+                        <div class="menu-item highlight">
+                            <span class="item-name">Asian Chili Crab</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$49.90</span>
+                        </div>
+                        <div class="menu-item highlight">
+                            <span class="item-name">Crayfish</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$59.90</span>
+                        </div>
+                    </div>
+                    <p class="menu-note">All mains served crumbed, battered, or grilled with chips & salad</p>
+                </div>
+
+                <!-- Oysters Tab -->
+                <div class="tab-content" id="oysters" role="tabpanel">
+                    <div class="oyster-grid">
+                        <div class="oyster-type">
+                            <h4>Natural</h4>
+                            <p class="oyster-description">Fresh, briny, pure ocean flavor</p>
+                            <div class="oyster-prices">
+                                <span>Half Dozen <strong>$21.90</strong></span>
+                                <span>Full Dozen <strong>$39.90</strong></span>
+                            </div>
+                        </div>
+                        <div class="oyster-type">
+                            <h4>Mornay</h4>
+                            <p class="oyster-description">Creamy cheese sauce, golden baked</p>
+                            <div class="oyster-prices">
+                                <span>Half Dozen <strong>$23.90</strong></span>
+                                <span>Full Dozen <strong>$44.90</strong></span>
+                            </div>
+                        </div>
+                        <div class="oyster-type">
+                            <h4>Kilpatrick</h4>
+                            <p class="oyster-description">Bacon, Worcestershire, grilled perfection</p>
+                            <div class="oyster-prices">
+                                <span>Half Dozen <strong>$22.90</strong></span>
+                                <span>Full Dozen <strong>$43.90</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sides Tab -->
+                <div class="tab-content" id="sides" role="tabpanel">
+                    <div class="menu-grid compact">
+                        <div class="menu-item">
+                            <span class="item-name">Battered Crab Stick (3 pcs)</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$8</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Battered Pineapple (3 pcs)</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$8</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Chips (Large)</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$8</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Buttered Corn (2 pcs)</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$8</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Coleslaw</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$8</span>
+                        </div>
+                    </div>
+                    <div class="sauces-section">
+                        <h4>Premium Sauces</h4>
+                        <p class="sauces-list">Aioli • Tartare • Tomato • Chili • Cocktail — <strong>$2.50 each</strong></p>
+                    </div>
+                </div>
+
+                <!-- Drinks Tab -->
+                <div class="tab-content" id="drinks" role="tabpanel">
+                    <div class="menu-grid compact">
+                        <div class="menu-item">
+                            <span class="item-name">Soft Drinks 600ml</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$5</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Lipton Iced Tea 500ml</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$5</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Gatorade 600ml</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$6</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Spring Valley Juice 300ml</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$5.50</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Still Water 600ml</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$4</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Still Water 1.5L</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$6</span>
+                        </div>
+                        <div class="menu-item">
+                            <span class="item-name">Bundaberg Ginger Beer / Lemon Lime</span>
+                            <span class="item-dots"></span>
+                            <span class="item-price">$5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- View Full Menu CTA -->
+            <div class="menu-cta">
+                <button class="btn btn-secondary" id="viewFullMenu">
+                    <span>View Full Menu</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 9l6 6 6-6"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+         OUR STORY SECTION
+    ================================= -->
+    <section class="story-section" id="story">
+        <div class="story-bg"></div>
+        <div class="container">
+            <div class="story-grid">
+                <div class="story-images">
+                    <div class="story-image-stack">
+                        <img src="https://images.unsplash.com/photo-1579631542720-3a87824fff86?w=400&h=500&fit=crop" 
+                             alt="Fresh fish at the market" 
+                             class="story-img story-img-1"
+                             loading="lazy">
+                        <img src="https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=300&h=400&fit=crop" 
+                             alt="Chef preparing seafood" 
+                             class="story-img story-img-2"
+                             loading="lazy">
+                    </div>
+                </div>
+                <div class="story-content">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">From Ocean to Table,<br>With Love</h2>
+                    <div class="story-text">
+                        <p>
+                            For over a decade, Kraken Seafood Kitchen has been the destination for seafood lovers 
+                            seeking an authentic coastal dining experience. We believe great seafood 
+                            starts with great sourcing.
+                        </p>
+                        <p>
+                            Every morning, our team personally selects the freshest catches from local 
+                            fishermen who share our commitment to sustainable practices. From the 
+                            pristine waters to your plate, we handle each ingredient with the respect 
+                            it deserves.
+                        </p>
+                        <p>
+                            Our chefs bring decades of combined experience, blending traditional 
+                            techniques with contemporary flair to create dishes that celebrate the 
+                            natural flavors of the sea.
+                        </p>
+                    </div>
+                    <div class="story-stats">
+                        <div class="stat">
+                            <span class="stat-number">10+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Guests</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Fresh Daily</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+         CHEF QUOTE SECTION
+    ================================= -->
+    <section class="quote-section">
+        <div class="container">
+            <blockquote class="chef-quote">
+                <div class="quote-icon">"</div>
+                <p>
+                    The ocean gives us everything. Our job is simply to honor that gift 
+                    by letting the quality speak for itself — simple preparations, 
+                    bold flavors, unforgettable moments.
+                </p>
+                <footer>
+                    <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=80&h=80&fit=crop" 
+                         alt="Head Chef Marcus Chen" 
+                         loading="lazy">
+                    <div>
+                        <cite>Marcus Chen</cite>
+                        <span>Head Chef & Co-founder</span>
+                    </div>
+                </footer>
+            </blockquote>
+        </div>
+    </section>
+
+    <!-- ================================
+         GALLERY SECTION
+    ================================= -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">A Feast for the Eyes</h2>
+            </div>
+            <div class="gallery-grid">
+                <figure class="gallery-item gallery-item-large" data-src="https://images.unsplash.com/photo-1559742811-822873691df8?w=1200">
+                    <img src="https://images.unsplash.com/photo-1559742811-822873691df8?w=600&h=400&fit=crop" 
+                         alt="Grilled seafood platter" 
+                         loading="lazy">
+                    <figcaption>Seafood Platter Grill</figcaption>
+                </figure>
+                <figure class="gallery-item" data-src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=1200">
+                    <img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=400&h=300&fit=crop" 
+                         alt="Fresh oysters on ice" 
+                         loading="lazy">
+                    <figcaption>Fresh Oysters</figcaption>
+                </figure>
+                <figure class="gallery-item" data-src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=1200">
+                    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=300&fit=crop" 
+                         alt="Grilled fish with lemon" 
+                         loading="lazy">
+                    <figcaption>Barramundi Fillet</figcaption>
+                </figure>
+                <figure class="gallery-item" data-src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=1200">
+                    <img src="https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=400&h=300&fit=crop" 
+                         alt="Chili crab dish" 
+                         loading="lazy">
+                    <figcaption>Asian Chili Crab</figcaption>
+                </figure>
+                <figure class="gallery-item gallery-item-tall" data-src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&h=600&fit=crop" 
+                         alt="Restaurant interior ambiance" 
+                         loading="lazy">
+                    <figcaption>Our Space</figcaption>
+                </figure>
+                <figure class="gallery-item" data-src="https://images.unsplash.com/photo-1579631542720-3a87824fff86?w=1200">
+                    <img src="https://images.unsplash.com/photo-1579631542720-3a87824fff86?w=400&h=300&fit=crop" 
+                         alt="Fresh fish selection" 
+                         loading="lazy">
+                    <figcaption>Daily Fresh Catch</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <button class="lightbox-prev" aria-label="Previous image">&#8249;</button>
+        <button class="lightbox-next" aria-label="Next image">&#8250;</button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- ================================
+         CTA STRIP
+    ================================= -->
+    <section class="cta-strip" id="reserve">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Experience Kraken Seafood Kitchen?</h2>
+                <p>Reserve your table or order online for pickup</p>
+            </div>
+            <div class="cta-buttons">
+                <a href="#reservation-form" class="btn btn-primary btn-large">Reserve a Table</a>
+                <a href="tel:+61398765432" class="btn btn-outline-light btn-large">Call Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+         RESERVATION FORM
+    ================================= -->
+    <section class="reservation-section" id="reservation-form">
+        <div class="container">
+            <div class="reservation-grid">
+                <div class="reservation-info">
+                    <span class="section-label">Reservations</span>
+                    <h2 class="section-title">Book Your Table</h2>
+                    <p>
+                        Whether it's a romantic dinner for two or a celebration with friends, 
+                        we'll make your experience unforgettable.
+                    </p>
+                    <div class="reservation-details">
+                        <div class="detail-item">
+                            <span class="detail-icon-large">🕐</span>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p>Mon - Thu: 11:30am - 9:00pm</p>
+                                <p>Fri - Sun: 11:30am - 10:00pm</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon-large">📍</span>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Harbour Drive</p>
+                                <p>Melbourne, VIC 3000</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="reservation-form" id="reservationForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Smith">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+61 400 000 000">
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Number of Guests</label>
+                            <select id="guests" name="guests" required class="margin-right-10">
+                                <option value="">Select guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7+">7+ Guests</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Date</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Preferred Time</label>
+                            <select id="time" name="time" required>
+                                <option value="">Select time</option>
+                                <option value="11:30">11:30 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="12:30">12:30 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="13:30">1:30 PM</option>
+                                <option value="18:00">6:00 PM</option>
+                                <option value="18:30">6:30 PM</option>
+                                <option value="19:00">7:00 PM</option>
+                                <option value="19:30">7:30 PM</option>
+                                <option value="20:00">8:00 PM</option>
+                                <option value="20:30">8:30 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="requests">Special Requests</label>
+                        <textarea id="requests" name="requests" rows="3" placeholder="Dietary requirements, special occasions, seating preferences..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large full-width">
+                        Confirm Reservation
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+         CONTACT & MAP SECTION
+    ================================= -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Find Us</span>
+                    <h2 class="section-title">Visit Kraken Seafood Kitchen</h2>
+                    <div class="contact-details">
+                        <a href="https://maps.google.com" class="contact-item" target="_blank" rel="noopener">
+                            <span class="contact-icon">📍</span>
+                            <span>123 Harbour Drive, Melbourne VIC 3000</span>
+                        </a>
+                        <a href="tel:+61398765432" class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <span>+61 3 9876 5432</span>
+                        </a>
+                        <a href="mailto:hello@krakenseafood.com.au" class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <span>hello@krakenseafood.com.au</span>
+                        </a>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" class="social-link">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Instagram" class="social-link">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="TripAdvisor" class="social-link">
+                            <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><circle cx="6.5" cy="13.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="13.5" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 13.5a9.5 9.5 0 0 1 18 0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4v5" stroke="currentColor" stroke-width="2"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <!-- Map placeholder - replace with actual embed -->
+                    <div class="map-placeholder">
+                        <img src="https://api.mapbox.com/styles/v1/mapbox/light-v11/static/144.9631,-37.8136,14,0/600x400?access_token=pk.placeholder" 
+                             alt="Map showing restaurant location" 
+                             loading="lazy">
+                        <div class="map-overlay">
+                            <a href="https://maps.google.com/?q=123+Harbour+Drive+Melbourne" 
+                               target="_blank" 
+                               rel="noopener" 
+                               class="btn btn-primary">
+                                Get Directions
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================================
+         FOOTER
+    ================================= -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <a href="#" class="footer-logo">
+                    <img src="assets/images/logo.png" alt="Kraken Seafood Kitchen" class="footer-logo-img">
+                    <span class="logo-text">Kraken Seafood Kitchen</span>
+                </a>
+                <p class="footer-tagline">Where the Kraken rules the kitchen</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kraken Seafood Kitchen. All rights reserved.</p>
+                <nav class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
